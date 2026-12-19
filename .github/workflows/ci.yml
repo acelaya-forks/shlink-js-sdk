@@ -8,7 +8,7 @@ on:
 
 jobs:
   ci:
-    uses: shlinkio/github-actions/.github/workflows/js-lib-ci.yml@main
+    uses: getshlink/github-actions/.github/workflows/js-lib-ci.yml@main
     secrets: inherit
     with:
       install-playwright: false
@@ -28,7 +28,7 @@ jobs:
             version: 'v2.x'
           - name: 'bun'
             version: '1.x'
-        shlink-version: ['5.1', '5.0', '4.6', '4.5', '4.4', '4.3', '4.2', '4.1', '4.0']
+        shlink-version: ['5.2', '5.1', '5.0', '4.6', '4.5', '4.4', '4.3', '4.2', '4.1', '4.0']
         shlink-api-version: ['3']
     steps:
       - uses: actions/checkout@v6
